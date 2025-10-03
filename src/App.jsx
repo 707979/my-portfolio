@@ -15,11 +15,11 @@ export default function App() {
         className="profile-pic" 
       />
       <div className="profile-info">
-        <h1 className="name">Your Name</h1>
+        <h1 className="name">AZKA KHALID</h1>
         <p className="title">Frontend Developer</p>
         <div className="socials">
-          <a href="https://www.linkedin.com/in/yourusername" target="_blank" className="social-link">LinkedIn</a>
-          <a href="https://github.com/yourusername" target="_blank" className="social-link">GitHub</a>
+          <a href="https://www.linkedin.com/in/azka-khalid-26b67437a" target="_blank" className="social-link">LinkedIn</a>
+          <a href="https://github.com/707979/" target="_blank" className="social-link">GitHub</a>
         </div>
       </div>
     </div>
